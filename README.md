@@ -51,6 +51,7 @@ engineering-prompts/
 | skill | 概要 |
 |---|---|
 | [technical-review](skills/technical-review/SKILL.md) | コード・設計文書の技術判断をレビューする観点と進め方 |
+| [review-triage](skills/review-triage/SKILL.md) | レビュー依頼を、詳しく見るもの・把握だけ・定型に仕分け、1 件を 1 分ほどで頭に入る形にまとめる |
 | [adr](skills/adr/SKILL.md) | アーキテクチャ決定記録の原則とテンプレート |
 | [guideline-authoring](skills/guideline-authoring/SKILL.md) | ガイドライン（活動の進め方）を、境界・フロー・判断の軸・関係者・ケーススタディで作る |
 | [design-principles](skills/design-principles/SKILL.md) | 原則（価値基準の優先順位と、領域の技術基準）を、接地先・収録基準・適用例で作る |
