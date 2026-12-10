@@ -1,6 +1,6 @@
 ---
 name: requirements-engineering
-description: ソフトウェア設計で「要件」と「制約」を正確に区別し、要求仕様・システム仕様として整理・レビューするときに使う。要件と制約の見分け方、要件レビューのチェックリスト、システム仕様書のテンプレートを提供する。要件, 制約, 要求, 要求仕様, システム仕様, 非機能要件, 要件レビュー, requirements, constraints で発火する。
+description: ソフトウェア設計で「要件」と「制約」を正確に区別し、要求仕様として整理・レビューするときに使う。要件と制約の見分け方と、要件レビューのチェックリストを提供する。システムがいまどうなっているかをまとめる仕様書は system-specification を使う。要件, 制約, 要求, 要求仕様, 非機能要件, 要件レビュー, requirements, constraints で発火する。
 ---
 
 # 要件エンジニアリング（要件と制約）
@@ -12,7 +12,8 @@ description: ソフトウェア設計で「要件」と「制約」を正確に�
 - 要求を整理し、何が交渉可能な要件で、何が動かせない制約かを切り分けるとき
 - 非機能要件（NFR）が技術選定に与える影響を見積もるとき
 - 要件をレビューするとき → [reference/review.md](reference/review.md)
-- 現状のシステム仕様を記録・共有するとき → [reference/template.md](reference/template.md)
+
+システムがいまどうなっているかを記録・共有する仕様書は、`system-specification` を使う。
 
 ## 定義
 
@@ -69,10 +70,8 @@ description: ソフトウェア設計で「要件」と「制約」を正確に�
 ## 参照
 
 - [reference/review.md](reference/review.md) — 要件を定義・レビューする際のチェックリスト（課題の明確性・ゴールの具体性・ユーザーストーリー・優先順位・スコープ・リスク・合意）
-- [reference/template.md](reference/template.md) — System Spec（システム仕様書）のディレクトリ構成とテンプレート
 
 ## 一次ソース
 
 - https://bmf-tech.com/posts/要件と制約の違い
 - https://tracery.jp/articles/entry/what-is-a-requirement
-- https://bmf-tech.com/posts/自分的システムの仕様書の構成
