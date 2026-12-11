@@ -108,4 +108,4 @@ CFP を書いて応募するところまでは `cfp-writing` を使う。
 
 ## 一次ソース
 
-- [CFPを書く技術](https://github.com/bmf-san/bmf-tech/blob/main/content/ja/posts/writing-cfp-techniques.md) — 「5. スライド構成」の守ること（載せる文字を少なくする、読み上げる原稿にしない、つなぎの一言、持ち時間より短く収める）
+- [CFPを書く技術](https://bmf-tech.com/ja/posts/writing-cfp-techniques/) — 「5. スライド構成」の守ること（載せる文字を少なくする、読み上げる原稿にしない、つなぎの一言、持ち時間より短く収める）

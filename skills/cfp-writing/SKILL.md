@@ -76,4 +76,4 @@ description: 登壇の提案（CFP）を書く。登壇の目的とイベント�
 
 ## 一次ソース
 
-- [CFPを書く技術](https://github.com/bmf-san/bmf-tech/blob/main/content/ja/posts/writing-cfp-techniques.md)
+- [CFPを書く技術](https://bmf-tech.com/ja/posts/writing-cfp-techniques/)
