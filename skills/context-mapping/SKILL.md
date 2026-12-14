@@ -168,4 +168,3 @@ description: 境界づけられたコンテキストどうしと、それを持�
 - Eric Evans『Domain-Driven Design: Tackling Complexity in the Heart of Software』
 - Eric Evans『[Domain-Driven Design Reference](https://www.domainlanguage.com/ddd/reference/)』
 - [DDD Crew: Context Mapping](https://github.com/ddd-crew/context-mapping)
-- [Context Mapper: Context Map](https://contextmapper.org/docs/context-map/)
