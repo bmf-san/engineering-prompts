@@ -59,7 +59,8 @@ engineering-prompts/
 | [system-specification](skills/system-specification/SKILL.md) | システムがいまどうなっているかを 9 ファイルの仕様書にまとめ、コードを根拠に書き、印刷できる形にする |
 | [architecture-strategy](skills/architecture-strategy/SKILL.md) | アーキテクチャ戦略・戦略レビュー |
 | [event-storming](skills/event-storming/SKILL.md) | ドメインイベントを時系列に並べ、業務の流れ・ルール・境界を見つける |
-| [strategic-design](skills/strategic-design/SKILL.md) | サブドメインをコア・支援・汎用に分類し、投資と境界づけられたコンテキストの関係を決める |
+| [strategic-design](skills/strategic-design/SKILL.md) | サブドメインをコア・支援・汎用に分類し、投資と境界づけられたコンテキストを決める |
+| [context-mapping](skills/context-mapping/SKILL.md) | コンテキストどうしとチームどうしの関係を地図に描き、上流・下流と関係の型を決め、問題を見つけて変える順番を決める |
 | [organization-design](skills/organization-design/SKILL.md) | チームの価値観（MVV）設計 |
 | [technical-writing](skills/technical-writing/SKILL.md) | 文章・ドキュメントの執筆とレビュー |
 | [fact-verification](skills/fact-verification/SKILL.md) | 主張を根拠と一次ソースに当たり直して確かめる裏取り・敵対的検証 |
