@@ -14,7 +14,7 @@ description: ドメインで起きる出来事（ドメインイベント）を�
 - システムをどこで分けるか（境界づけられたコンテキスト、サービス、チーム）を考えたいとき
 - 機能を設計する前に、業務のルールと例外を洗い出したいとき
 
-要件と制約の切り分けは `requirements-engineering`、見つけた境界をサブドメインとして分類し、コンテキストの関係を決めるところは `strategic-design`、分割の方針を戦略として決めるところは `architecture-strategy`、見つかった課題の整理は `problem-framing` を使う。
+要件と制約の切り分けは `requirements-engineering`、見つけた境界をサブドメインとして分類するところは `strategic-design`、境界どうしの関係を描くところは `context-mapping`、分割の方針を戦略として決めるところは `architecture-strategy`、見つかった課題の整理は `problem-framing` を使う。
 
 ## 1. 目的と粒度を決める
 
