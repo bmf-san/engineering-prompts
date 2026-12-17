@@ -62,7 +62,7 @@ engineering-prompts/
 | [event-storming](skills/event-storming/SKILL.md) | ドメインイベントを時系列に並べ、業務の流れ・ルール・境界を見つける |
 | [strategic-design](skills/strategic-design/SKILL.md) | サブドメインをコア・支援・汎用に分類し、投資と境界づけられたコンテキストを決める |
 | [context-mapping](skills/context-mapping/SKILL.md) | コンテキストどうしとチームどうしの関係を地図に描き、上流・下流と関係の型を決め、問題を見つけて変える順番を決める |
-| [organization-design](skills/organization-design/SKILL.md) | チームの価値観（MVV）設計 |
+| [team-mvv](skills/team-mvv/SKILL.md) | チームの MVV を、届ける相手・判断できる Vision・トレードオフとしての Values で決め、過去の判断に当てて確かめる |
 | [technical-writing](skills/technical-writing/SKILL.md) | 文章・ドキュメントの執筆とレビュー |
 | [fact-verification](skills/fact-verification/SKILL.md) | 主張を根拠と一次ソースに当たり直して確かめる裏取り・敵対的検証 |
 | [social-filter](skills/social-filter/SKILL.md) | 発言や文章を出す前に、人を傷つけないか・炎上しないかを点検し、言いたいことを残して直す |
