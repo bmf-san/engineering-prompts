@@ -14,7 +14,7 @@ description: 新しい技術（仕様、プロトコル、ミドルウェア、�
 - 既存のシステムに新しい技術を組み込む、または置き換える検討をするとき
 - 引き継ぎで、システムを支えている技術の性質と限界をつかむとき
 
-どの技術を選ぶかを決めるところは `architecture-strategy`、決めたことを記録するところは `adr`、設計の判断をレビューするところは `technical-review`、既存のシステムがいまどうなっているかをつかむところは `system-specification`、情報源の主張を一次ソースで確かめるところは `fact-verification`、事例やベンチマークを吟味するところは `critical-thinking` を使う。
+アーキテクチャの方向性を戦略として決めるところは `architecture-strategy`、技術を選んだ判断を記録するところは `adr`、設計の判断をレビューするところは `technical-review`、既存のシステムがいまどうなっているかをつかむところは `system-specification`、情報源の主張を一次ソースで確かめるところは `fact-verification`、事例やベンチマークを吟味するところは `critical-thinking` を使う。
 
 ## どこまで理解するか
 
