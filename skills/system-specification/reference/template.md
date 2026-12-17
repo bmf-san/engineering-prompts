@@ -175,7 +175,7 @@ docs/spec/
 
 ### 08_sequence.md — シーケンス図
 
-```markdown
+````markdown
 # Sequences
 
 ユースケース一覧に対応するシーケンスを記述する。
@@ -194,7 +194,7 @@ sequenceDiagram
     API-->>Frontend: {レスポンス}
     Frontend-->>User: {表示}
 ```
-```
+````
 
 ### 09_references.md — 参考資料
 
