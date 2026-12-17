@@ -55,7 +55,7 @@ engineering-prompts/
 | [adr](skills/adr/SKILL.md) | アーキテクチャ決定記録の原則とテンプレート |
 | [guideline-authoring](skills/guideline-authoring/SKILL.md) | ガイドライン（活動の進め方）を、境界・フロー・判断の軸・関係者・ケーススタディで作る |
 | [design-principles](skills/design-principles/SKILL.md) | 原則（価値基準の優先順位と、領域の技術基準）を、接地先・収録基準・適用例で作る |
-| [requirements-engineering](skills/requirements-engineering/SKILL.md) | 要件と制約の区別・要件レビュー |
+| [requirements-engineering](skills/requirements-engineering/SKILL.md) | 要求を要件と制約に分け、判定できる合格基準と根拠のトレースまで書いてレビューする |
 | [tech-catch-up](skills/tech-catch-up/SKILL.md) | 新しい技術を、トレードオフ・前提・壊れ方・出口まで、設計の判断に使える深さで素早く理解する |
 | [system-specification](skills/system-specification/SKILL.md) | システムがいまどうなっているかを 9 ファイルの仕様書にまとめ、コードを根拠に書き、印刷できる形にする |
 | [architecture-strategy](skills/architecture-strategy/SKILL.md) | アーキテクチャ戦略・戦略レビュー |
